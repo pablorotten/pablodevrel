@@ -31,6 +31,10 @@ header:
 - **Training:** Showed consultants how to use the assistant once it was ready.
 - **Result:** Cut developer work on extraction requests by about 90%. The few requests it could not handle took minutes to finish by hand instead of hours.
 
+*SaaS development*
+- **Full-stack development:** Built and maintained the clinical trial SaaS in Scala, with ScalaJS on the browser side and Scala services on the backend.
+- **Deployment:** Ran the application on AWS and set up automated builds and releases with GitLab CI and Argo.
+
 **Software Engineer**
   ~ Noesis Solutions
   ~ 2017 - 2021
@@ -58,51 +62,29 @@ B.Eng. in Computer Engineering
 
 ## Personal Projects: [pablodevrel.com](https://pablodevrel.com)
 
-[~P1]: **Tabnas: How to define a grammar**
-    *Technical Content & Critical Review*
-    - Gave an executable RFC 5234 ABNF grammar to the Abaqus/CalculiX `.inp` file format - a format everyone can read but nobody has a grammar for - and shipped validation, keyword inspection and JSON export that all run from that one grammar file.
-    - [<span class="iconify" data-icon="ph:dev-to-logo-fill"></span> dev.to article](https://dev.to/pablodevrel/tabnas-how-to-define-a-grammar-243i)
+[~P1]: **Your API needs a ❤️ Best Friend Forever ❤️** *Technical video*
+    - Explained the difference between an API gateway and a BFF, and where product logic belongs. [🎥 Video](https://www.youtube.com/watch?v=d8GkpmMJqsI)
 
-[~P2]: **Your API needs a ❤️ Best Friend Forever ❤️**
-    *Technical Content*
-    - Explained the difference between an API gateway and a BFF, and why product logic belongs behind the gateway, not in Tyk virtual endpoints.
-    - [🎥 YouTube video](https://www.youtube.com/watch?v=d8GkpmMJqsI)
+[~P2]: **Tabnas: How to define a grammar** *Technical writing*
+    - Wrote an executable ABNF grammar for the Abaqus/CalculiX `.inp` format, with validation and JSON export. [<span class="iconify" data-icon="ph:dev-to-logo-fill"></span> dev.to](https://dev.to/pablodevrel/tabnas-how-to-define-a-grammar-243i)
 
-[~P3]: **So... Vercel doesn't have built-in email?**
-    *Technical Content, Tutorial & Short*
-    - Wrote a step-by-step tutorial on setting up a professional email address for a Vercel-hosted domain using Amelu's free tier, with IMAP/SMTP support.
-    - [<span class="iconify" data-icon="ph:dev-to-logo-fill"></span> dev.to article](https://dev.to/pablodevrel/so-vercel-doesnt-have-built-in-email-2dpd) | [<span class="iconify" data-icon="logos:linkedin"></span> LinkedIn short](https://www.linkedin.com/posts/pablo-antonio-rodriguez-rubio_vercel-email-devrel-ugcPost-7496207571498905600-7t-N/)
+[~P3]: **Amelu: Vercel doesn't have built-in email?** *Video and article*
+    - Step-by-step guide to professional email for a Vercel-hosted domain using Amelu's free tier. [<span class="iconify" data-icon="logos:linkedin"></span> Short](https://www.linkedin.com/posts/pablo-antonio-rodriguez-rubio_vercel-email-devrel-ugcPost-7496207571498905600-7t-N/) | [<span class="iconify" data-icon="ph:dev-to-logo-fill"></span> dev.to](https://dev.to/pablodevrel/so-vercel-doesnt-have-built-in-email-2dpd)
 
-[~P4]: **PearNote: Real-Time Sync Without a Backend**
-    *Technical Content & Demo*
-    - Built a real-time collaborative sticky notes app with no server - two phones syncing peer-to-peer via the [Holepunch](https://holepunch.to/) stack.
-    - [🎥 YouTube video](https://www.youtube.com/watch?v=B8783WSrCjI) | [Link to GitHub Repository](https://github.com/pablorotten/PearNote)
+[~P4]: **PearNote: real-time sync without a backend** *Demo*
+    - Built a collaborative sticky notes app where two phones sync peer-to-peer through [Holepunch](https://holepunch.to/). [🎥 Video](https://www.youtube.com/watch?v=B8783WSrCjI) | [GitHub](https://github.com/pablorotten/PearNote)
 
-[~P5]: **Pridianum: WWII Interactive Map**
-    *Video Demo & Storytelling*
-    - Created a video demo telling a story through [Pridianum](https://pridianum.xyz/), an interactive WWII map.
-    - [🌐 Website](https://pridianum.xyz/) | [<span class="iconify" data-icon="skill-icons:instagram"></span> Instagram reel](https://www.instagram.com/reel/DZN5QjpuKfZ/)
+[~P5]: **Pridianum: WWII interactive map** *Video demo*
+    - Made a video demo telling a story through an interactive WWII map. [🌐 Website](https://pridianum.xyz/) | [<span class="iconify" data-icon="skill-icons:instagram"></span> Reel](https://www.instagram.com/reel/DZN5QjpuKfZ/)
 
-[~P6]: **Beyond the Bytecode: Solving OWASP UnCrackable L1 with Guardsquare Tools**
-    *Technical Video & Documentation*
-    - Created a step-by-step guide on bypassing root detection and decrypting AES-256 secrets in Android apps using `ProGuard Assembler`.
-    - [🎥 YouTube video](https://www.youtube.com/watch?v=mUKR67VA0Lg) | [Link to GitHub Repository](https://github.com/pablorotten/GuardSquare-devrel-project)
+[~P6]: **Beyond the Bytecode: OWASP UnCrackable L1** *Technical video*
+    - Step-by-step guide to bypassing root detection and decrypting AES-256 secrets in Android apps. [🎥 Video](https://www.youtube.com/watch?v=mUKR67VA0Lg) | [GitHub](https://github.com/pablorotten/GuardSquare-devrel-project)
 
-[~P7]: **Movie Kombat: React + TypeScript Tournament App**
-    *Full-Stack Web Development & API Integration*
-    - Built an interactive movie bracket app using **React, TypeScript, and Tailwind CSS v4**.
-    - Integrated third-party API [TMDB](https://developer.themoviedb.org/docs/getting-started) for movie search and platforms availability.
-    - [Link to GitHub Repository](https://github.com/pablorotten/movie-kombat) | [Live App](https://moviekombat.app/) | [🎥 Promo video](https://youtube.com/shorts/OPYjPb3ffrs?feature=share) | [<span class="iconify" data-icon="logos:linkedin"></span> post](https://www.linkedin.com/posts/pablo-antonio-rodriguez-rubio_sideproject-activity-7462103830365900800-YTVn?utm_source=share&utm_medium=member_desktop&rcm=ACoAADUa0hwB06eAXuLcZS24G6hAF7MsJupSDnM)
+[~P7]: **Movie Kombat** *Full-stack app & Promo video*
+    - Movie bracket app in React and TypeScript, using the TMDB API for search and streaming availability. [GitHub](https://github.com/pablorotten/movie-kombat) | [Live app](https://moviekombat.app/) | [🎥 Video](https://youtube.com/shorts/OPYjPb3ffrs?feature=share)
 
-[~P8]: **Technical Documentation & Learning Resources**
-    *Educational Content Creation & Knowledge Sharing*
-    - Documentation of technologies and frameworks I used in my work and projects.
-    - **React:** React documentation with Vite and Tailwind CSS integration guides
-      ([Vite + React + Tailwind](https://github.com/pablorotten/vite-react-tailwind) | [Learning React Guide](https://github.com/pablorotten/vite-react-tailwind/blob/main/Learning-React.md))
-    - **Scala:** Documented advanced Scala concepts and Akka framework fundamentals for distributed systems
-      ([Rock the JVM - Scala](https://github.com/pablorotten/rock-the-jvm-scala-beginners) | [Akka Essentials](https://github.com/pablorotten/akka-essentials))
-    - **Java & ORM:** Technical notes on Hibernate framework covering entity mapping, transactions, and best practices
-      ([Hibernate Course](https://github.com/pablorotten/hibernate-course))
+[~P8]: **Technical documentation** *Learning resources*
+    - React, Scala and Hibernate guides published on GitHub. [React](https://github.com/pablorotten/vite-react-tailwind) | [Scala](https://github.com/pablorotten/rock-the-jvm-scala-beginners) | [Hibernate](https://github.com/pablorotten/hibernate-course)
 
 ## Skills
 
@@ -115,6 +97,10 @@ B.Eng. in Computer Engineering
 <span class="iconify" data-icon="logos:aws"></span> AWS
 <span class="iconify" data-icon="logos:gitlab"></span> CI/CD
 
+**AI workflow:** 
+<span class="iconify" data-icon="simple-icons:openai"></span> ChatGPT & Codex
+<span class="iconify" data-icon="lucide:terminal"></span> OpenCode
+<span class="iconify" data-icon="lucide:bot"></span> Agentic development
 
 **Content & Creative:** 
 <span class="iconify" data-icon="hugeicons:capcut-rectangle"></span> CapCut
@@ -122,7 +108,6 @@ B.Eng. in Computer Engineering
 <span class="iconify" data-icon="simple-icons:synfigstudio"></span> Synfig
 <span class="iconify" data-icon="simple-icons:affinity"></span> Affinity
 <span class="iconify" data-icon="simple-icons:confluence"></span> Confluence
-
 
 **Languages:** 
 <span class="iconify" data-icon="openmoji:flag-spain"></span> Spanish (Native)
