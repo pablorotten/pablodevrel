@@ -18,14 +18,18 @@ header:
   ~ N-SIDE
   ~ 2021 - 2026
 
-*SaaS platform optimizing complex clinical trials for pharmaceutical companies. Led a new API product branch from conception to production. Split 50/50 between solutions engineering (customer-facing product adoption) and development (building the API platform).*
+*API platform*
+- **Customer discovery:** Worked directly with customers and their technical users to learn what they needed to send to and pull from the platform, and how they were doing it by hand in the UI.
+- **API design and implementation:** Designed and built around 50 endpoints for those integrations, and documented them with OpenAPI specs.
+- **Adoption and support:** Guided customers through integration with screencasts and hands-on help, and answered their technical emails and feature requests.
+- **Documentation and training:** Wrote the external API docs, produced video tutorials, and trained consultants and customers. Repetitive "how do I do this" and "this is not working" questions dropped by about 80% over six months.
+- **Result:** The proof of concept for one client became an API adopted by 11 accounts, 5 at launch and 6 more once it could handle different customers needs.
 
-- **Customer Discovery:** Engaged directly with customers, technical users, and power users to understand their integration needs, workflows, and pain points, translating them into concrete product capabilities - designed and delivered ~50 API endpoints covering a wide range of use cases.
-- **Data Extraction Product:** Extended API usage to internal teams for bulk data extraction (faster than manual UI workflows), then identified the same capability as a sellable product - customers could access their own historic supply chain data (shipments, CO2 emissions, trial duration, etc.) directly via the API. Launched a new profitable business line for the company.
-- **PoC to Production:** Started from a Proof of Concept for a key client and iterated into a full working product now adopted by all existing accounts - integrated 5 new customers after initial launch.
-- **Guided Adoption & Support:** Guided clients through integration with screencasts and hands-on support, answered technical emails covering problems, questions, and feature suggestions - significantly reducing integration friction and the volume of support requests.
-- **Content creation:** Wrote all external documentation on how to use the API, produced video tutorials and demos, and presented new features to customers and the wider community - increasing API usage and cutting the number of technical support tickets.
-- **Developer Experience:** Started as a developer on the main web application, building features for clinical trial optimization. Pivoted to building the API infrastructure on the **TYK** gateway, designing internal documentation, and creating automation workflows.
+*Chat-to-SQL assistant with AI*
+- **Community:** Ran the Slack channel where consultants asked for data and set up a ticket system that turned each request into a Jira task for the team to prioritize.
+- **What I did:** Designed and built an assistant that turns plain-language requests into SQL, so consultants could get the data they needed without waiting for a developer.
+- **Training:** Showed consultants how to use the assistant once it was ready.
+- **Result:** Cut developer work on extraction requests by about 90%. The few requests it could not handle took minutes to finish by hand instead of hours.
 
 **Software Engineer**
   ~ Noesis Solutions
@@ -35,15 +39,9 @@ header:
 - **Data Visualization:** Engineered complex data visualization dashboards almost from scratch using Java Web Toolkit (JwT), enabling engineers to interactively analyze and render large-scale engineering datasets with hundreds of thousands of data points.
 - **Knowledge Sharing:** Created detailed internal documentation mapping out data sources, database extraction logic, and charting mechanics, successfully onboarding other developers and streamlining future dashboard iterations.
 
-**Freelance Software Developer**
-  ~ Remote / Granada, Spain
-  ~ 2015 - 2017
-
-- **Mobile Development:** Developed cross-platform mobile applications for iOS and Android from scratch using the Ionic framework.
-
 **Software Engineer (Research & Development)**
   ~ Universidad De Granada (DECSAI)
-  ~ 2015 - 2016
+  ~ 2015 - 2017
 
 - Joined the Department of Computer Science and Artificial Intelligence to develop a fuzzy model to enhance user profiles in microblogging sites using deep relations.
 
