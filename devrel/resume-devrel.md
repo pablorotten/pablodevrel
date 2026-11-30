@@ -2,7 +2,7 @@
 name: Pablo Antonio Rodriguez Rubio
 header:
   - text: |
-      <span style="font-size: 1.2em; font-weight: bold;"> DevRel ▪️ Solutions Engineer ▪️ Developer </span>
+      <span style="font-size: 1.2em; font-weight: bold;"> DevRel ▪️ Software Engineer </span>
 ---
 
 <p class="resume-contact">
@@ -11,43 +11,44 @@ header:
   <a href="https://pablodevrel.com"><span class="iconify" data-icon="flat-color-icons:globe"></span> pablodevrel.com</a>
 </p>
 
+Software developer with 10+ years of software engineering experience. I help customers adopt APIs and technical products through discovery, integration support, documentation, training, and technical content. Built an API used by 11 customer accounts and an AI assistant that reduced developer time spent on data requests by about 90%.
 
 ## Experience
 
-**Solutions Engineer / Software Engineer**
+**Software Engineer**
   ~ N-SIDE
   ~ 2021 - 2026
 
 *API platform*
 - **Customer discovery:** Worked directly with customers and their technical users to learn what they needed to send to and pull from the platform, and how they were doing it by hand in the UI.
 - **API design and implementation:** Designed and built around 50 endpoints for those integrations, and documented them with OpenAPI specs.
-- **Adoption and support:** Guided customers through integration with screencasts and hands-on help, and answered their technical emails and feature requests.
+- **Adoption and support:** Guided customers through integration with screencasts and hands-on help, and responded to technical questions and feature requests.
 - **Documentation and training:** Wrote the external API docs, produced video tutorials, and trained consultants and customers. Repetitive "how do I do this" and "this is not working" questions dropped by about 80% over six months.
-- **Result:** The proof of concept for one client became an API adopted by 11 accounts, 5 at launch and 6 more once it could handle different customers needs.
+- **Result:** Turned one client's proof of concept into an API adopted by 11 accounts: 5 at launch and 6 more after it could support different customers' needs.
 
-*Chat-to-SQL assistant with AI*
+*AI chat-to-SQL assistant*
 - **Community:** Ran the Slack channel where consultants asked for data and set up a ticket system that turned each request into a Jira task for the team to prioritize.
 - **What I did:** Designed and built an assistant that turns plain-language requests into SQL, so consultants could get the data they needed without waiting for a developer.
 - **Training:** Showed consultants how to use the assistant once it was ready.
 - **Result:** Cut developer work on extraction requests by about 90%. The few requests it could not handle took minutes to finish by hand instead of hours.
 
 *SaaS development*
-- **Full-stack development:** Built and maintained the clinical trial SaaS in Scala, with ScalaJS on the browser side and Scala services on the backend.
+- **Full-stack development:** Built and maintained the clinical-trial SaaS in Scala, with Scala.js on the browser side and Scala services on the backend.
 - **Deployment:** Ran the application on AWS and set up automated builds and releases with GitLab CI and Argo.
 
 **Software Engineer**
   ~ Noesis Solutions
   ~ 2017 - 2021
 
-*Cloud-native collaborative platform transforming legacy desktop simulation workflows into web-based engineering solutions.*
-- **Data Visualization:** Engineered complex data visualization dashboards almost from scratch using Java Web Toolkit (JwT), enabling engineers to interactively analyze and render large-scale engineering datasets with hundreds of thousands of data points.
+*Built a cloud-native collaborative platform that transformed legacy desktop simulation workflows into web-based engineering solutions.*
+- **Data Visualization:** Engineered complex data visualization dashboards almost from scratch using Java Web Toolkit (JWt), enabling engineers to interactively analyze and render large-scale engineering datasets with hundreds of thousands of data points.
 - **Knowledge Sharing:** Created detailed internal documentation mapping out data sources, database extraction logic, and charting mechanics, successfully onboarding other developers and streamlining future dashboard iterations.
 
 **Software Engineer (Research & Development)**
-  ~ Universidad De Granada (DECSAI)
+  ~ Universidad de Granada (DECSAI)
   ~ 2015 - 2017
 
-- Joined the Department of Computer Science and Artificial Intelligence to develop a fuzzy model to enhance user profiles in microblogging sites using deep relations.
+- Joined the Department of Computer Science and Artificial Intelligence and developed a fuzzy model to enhance user profiles in microblogging sites using deep relations.
 
 \newpage
 
@@ -58,7 +59,7 @@ header:
 
 B.Eng. in Computer Engineering
   ~ 2010 - 2015
-- **Final Project:** Developed a complete real-time bus tracking system, including the Hybrid Android/iOS mobile applications and supporting backend infrastructure.
+- **Final-year project:** Developed a complete real-time bus tracking system, including hybrid mobile applications for Android and iOS and supporting backend infrastructure.
 
 ## Personal Projects: [pablodevrel.com](https://pablodevrel.com)
 
