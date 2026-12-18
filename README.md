@@ -3,12 +3,12 @@
 Source code deployed on GitHub Pages at pablodevrel.com.
 
 - Live site: https://pablodevrel.com
-- Resume page: https://pablodevrel.com/devrel
+- Resume page: https://pablodevrel.com/resume
 
 Structure:
 
 - `index.html`, `styles.css` - root CV site
-- `devrel/` - resume page (single CV used for DevRel and engineering roles)
+- `resume/` - resume page (single CV used for DevRel and engineering roles)
 - `images/` - site images
 - `CNAME` - custom domain (pablodevrel.com)
 
