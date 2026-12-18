@@ -11,7 +11,7 @@ header:
   <a href="https://pablodevrel.com"><span class="iconify" data-icon="flat-color-icons:globe"></span> pablodevrel.com</a>
 </p>
 
-Software developer with 10+ years of software engineering experience, helping customers adopt APIs and technical products through discovery, documentation, training and technical content.
+Software developer with 10+ years of experience building distributed systems in Scala and helping customers adopt APIs and technical products through discovery, documentation, training and technical content.
 
 ## 💼 Work Experience
 
@@ -25,7 +25,7 @@ Software developer with 10+ years of software engineering experience, helping cu
 
 *Supply App*
 - **Product:** The SaaS pharma companies use to plan and manage drug supply for their clinical trials: demand, stock, shipments and expiry.
-- **Full-stack development:** Built and maintained it in Scala, with Scala.js in the browser, and ran it on AWS with automated builds and releases through GitLab CI and Argo.
+- **Full-stack development:** Built and maintained it in Scala, with Scala.js in the browser, and ran it on AWS with automated builds and releases through GitLab CI and Argo. Also served as Kanban Lead.
 
 **Software Engineer**
   ~ Noesis Solutions
@@ -102,6 +102,9 @@ B.Eng. in Computer Engineering
 <span class="iconify" data-icon="logos:react"></span> React
 <span class="iconify" data-icon="logos:aws"></span> AWS
 <span class="iconify" data-icon="logos:gitlab"></span> CI/CD
+<span class="iconify" data-icon="logos:python"></span> Python
+<span class="iconify" data-icon="logos:postgresql"></span> PostgreSQL
+<span class="iconify" data-icon="logos:mysql"></span> MySQL
 
 **AI workflow:** 
 <span class="iconify" data-icon="simple-icons:openai"></span> ChatGPT & Codex

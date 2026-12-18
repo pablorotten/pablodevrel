@@ -13,9 +13,10 @@ material live in a separate private repo (`cv`), not here.
 - **Never commit.** The user reviews and commits manually.
 - `CNAME` pins the custom domain (pablodevrel.com); DNS zone file is in `BIND/`.
   Do not change these without asking.
-- Markdown resumes (`dev/resume-dev.md`, `devrel/resume-devrel.md`) are the
-  editable sources; `index.html` and PDFs are rendered artifacts. Update the
-  Markdown first, then regenerate artifacts; ask before regenerating.
+- Markdown resume (`devrel/resume-devrel.md`) is the editable source, used for
+  both DevRel and software engineering roles; `index.html` and the PDF
+  (`devrel/Pablo-Antonio-Rodriguez-Rubio-DEV.pdf`) are rendered artifacts. Update
+  the Markdown first, then regenerate artifacts; ask before regenerating.
 
 ## Writing style
 

@@ -104,16 +104,6 @@ header {
     transform: translateY(-2px);
 }
 
-.cv-link.dev {
-    background-color: var(--secondary);
-    color: white;
-}
-
-.cv-link.dev:hover {
-    background-color: #268a42;
-    transform: translateY(-2px);
-}
-
 /* Main Container */
 main {
     max-width: 1200px;
