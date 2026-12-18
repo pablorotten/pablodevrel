@@ -2,7 +2,7 @@
 name: Pablo Antonio Rodriguez Rubio
 header:
   - text: |
-      <span style="font-size: 1.2em; font-weight: bold;"> DevRel ▪️ Software Engineer </span>
+      <span style="font-size: 1.2em; font-weight: bold;"> Developer Advocate ▪️ Software Engineer </span>
 ---
 
 <p class="resume-contact">
@@ -11,9 +11,9 @@ header:
   <a href="https://pablodevrel.com"><span class="iconify" data-icon="flat-color-icons:globe"></span> pablodevrel.com</a>
 </p>
 
-Software developer with 10+ years of software engineering experience. I help customers adopt APIs and technical products through discovery, integration support, documentation, training, and technical content. Built an API used by 11 customer accounts and an AI assistant that reduced developer time spent on data requests by about 90%.
+Software developer with 10+ years of software engineering experience. I help customers adopt APIs and technical products through discovery, integration support, documentation, training, and technical content.
 
-## Experience
+## Work Experience
 
 **Software Engineer**
   ~ N-SIDE
@@ -26,29 +26,42 @@ Software developer with 10+ years of software engineering experience. I help cus
 - **Documentation and training:** Wrote the external API docs, produced video tutorials, and trained consultants and customers. Repetitive "how do I do this" and "this is not working" questions dropped by about 80% over six months.
 - **Result:** Turned one client's proof of concept into an API adopted by 11 accounts: 5 at launch and 6 more after it could support different customers' needs.
 
-*AI chat-to-SQL assistant*
-- **Community:** Ran the Slack channel where consultants asked for data and set up a ticket system that turned each request into a Jira task for the team to prioritize.
-- **What I did:** Designed and built an assistant that turns plain-language requests into SQL, so consultants could get the data they needed without waiting for a developer.
-- **Training:** Showed consultants how to use the assistant once it was ready.
-- **Result:** Cut developer work on extraction requests by about 90%. The few requests it could not handle took minutes to finish by hand instead of hours.
-
-*SaaS development*
-- **Full-stack development:** Built and maintained the clinical-trial SaaS in Scala, with Scala.js on the browser side and Scala services on the backend.
+*Supply App*
+- **Product:** The SaaS pharma companies use to plan and manage the drug supply for their clinical trials.
+- **Full-stack development:** Built and maintained the SaaS pharma companies use to plan and manage the drug supply for their clinical trials: demand, stock, shipments and expiry. Scala on the backend, Scala.js in the browser.
 - **Deployment:** Ran the application on AWS and set up automated builds and releases with GitLab CI and Argo.
 
 **Software Engineer**
   ~ Noesis Solutions
   ~ 2017 - 2021
 
-*Built a cloud-native collaborative platform that transformed legacy desktop simulation workflows into web-based engineering solutions.*
-- **Data Visualization:** Engineered complex data visualization dashboards almost from scratch using Java Web Toolkit (JWt), enabling engineers to interactively analyze and render large-scale engineering datasets with hundreds of thousands of data points.
-- **Knowledge Sharing:** Created detailed internal documentation mapping out data sources, database extraction logic, and charting mechanics, successfully onboarding other developers and streamlining future dashboard iterations.
+*id8, cloud-native platform for engineering simulation*
+- **Product:** id8 is Noesis' web platform for engineering simulation. Engineers connect the simulation software they already use, automate long chains of runs, and compare design variants in dashboards instead of setting each run up by hand. I worked on the team that moved these workflows from desktop tools to the browser.
+- **Data visualization:** Built complex dashboards almost from scratch with Java Web Toolkit (JWt), so engineers could explore and compare result sets with hundreds of thousands of data points.
+- **Knowledge sharing:** Wrote internal documentation on data sources, database extraction logic and charting mechanics, which onboarded other developers and sped up later dashboard work.
 
 **Software Engineer (Research & Development)**
   ~ Universidad de Granada (DECSAI)
   ~ 2015 - 2017
 
 - Joined the Department of Computer Science and Artificial Intelligence and developed a fuzzy model to enhance user profiles in microblogging sites using deep relations.
+
+## 🤖 AI Experience
+
+*AI chat-to-SQL assistant (N-SIDE)*
+- **Origin:** Consultants kept asking developers for data extracts from a legacy database, and each request meant writing SQL by hand and exporting the result to Excel.
+- **What I built:** Proposed, designed and built an internal assistant where a consultant describes the extraction in plain language and gets the SQL, the result and an Excel download. It runs read-only against a non-production copy, and the consultant checks the result before it reaches a client.
+- **How it works:** Vanna.ai and Python, with retrieval over the database schemas, plain-language documentation of the legacy model, and question-to-SQL pairs from requests we had already delivered. The LLM is a swappable connector: API, Amazon Bedrock for data residency, or self-hosted open weights.
+- **Evaluation and result:** Set the success criteria before building (8 of 10 typical consultant questions answered correctly) and measured against them. Developer work on extraction requests dropped by about 90%; the hard cases went from writing SQL from scratch to reviewing one generated query.
+
+*API docs agent (N-SIDE)*
+- Built an agent that reads the API code, compares it with the external documentation, and reports drift: missing endpoints, deprecated query parameters, undocumented payload options, broken examples. It proposes the fixes as pull requests, and a human reviews and merges.
+
+*My development workflow*
+- **Agentic coding:** Work in OpenCode & Codex every day, with custom skills for repeated workflows, AGENTS.md files that give the agent repo-specific rules, and subagents for parallel research.
+- **MCP:** Connect MCP servers for GitHub, browser automation, Postman and model benchmarks to the same setup.
+- **Content production:** Uses AI for research, fact-checking, screen capture and video editing.
+
 
 \newpage
 
@@ -102,13 +115,13 @@ B.Eng. in Computer Engineering
 <span class="iconify" data-icon="simple-icons:openai"></span> ChatGPT & Codex
 <span class="iconify" data-icon="lucide:terminal"></span> OpenCode
 <span class="iconify" data-icon="lucide:bot"></span> Agentic development
+<span class="iconify" data-icon="simple-icons:modelcontextprotocol"></span> MCP
 
 **Content & Creative:** 
 <span class="iconify" data-icon="hugeicons:capcut-rectangle"></span> CapCut
 <span class="iconify" data-icon="simple-icons:obsstudio"></span> OBS Studio
-<span class="iconify" data-icon="simple-icons:synfigstudio"></span> Synfig
+<span class="iconify" data-icon="thesvg-color:remotion"></span> Remotion
 <span class="iconify" data-icon="simple-icons:affinity"></span> Affinity
-<span class="iconify" data-icon="simple-icons:confluence"></span> Confluence
 
 **Languages:** 
 <span class="iconify" data-icon="openmoji:flag-spain"></span> Spanish (Native)
